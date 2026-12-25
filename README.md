@@ -155,3 +155,7 @@ setup-root.sh           One-time system setup
 ## Disclaimer
 
 This is an independent project, not affiliated with or endorsed by Logitech. Logitech, MX Master, MX Keys and Logi Options+ are trademarks of their respective owner.
+
+## License
+
+Released under the [MIT License](LICENSE).
