@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Logi Control
+Name[he]=Logi Control – עכבר ומקלדת
+Comment=Configure Logitech MX mouse and keyboard
+Exec=logi-control
+Icon=input-mouse
+Terminal=false
+Type=Application
+Categories=Settings;HardwareSettings;
+Keywords=logitech;mouse;keyboard;dpi;mx;
